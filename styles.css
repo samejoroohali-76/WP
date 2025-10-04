@@ -1,0 +1,62 @@
+.nav {
+    background-color: blue;
+    color: white;
+    text-align: justify;
+    padding: 30px;
+    text-decoration: dashed;
+    font-size: 40px;
+}
+.container {
+    background-color: antiquewhite;
+    color: black;
+    padding: 10px;
+    text-align: justify;
+    font-weight: medium;
+    text-align: center;
+    position: static;
+
+}
+.container2 {
+    background-color: antiquewhite;
+    color: black;
+    padding: 10px;
+    text-align: justify;
+    font-weight: medium;
+    position: relative;
+}
+.container3 {
+    background-color: antiquewhite;
+    color: black;
+    padding: 10px;
+    text-align: justify;
+    font-weight: medium;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    
+}
+.container4 {
+    background-color: antiquewhite;
+    color: black;
+    padding: 10px;
+    text-align: justify;
+    font-weight: medium;
+    position: fixed;
+}
+
+h1 {
+    font-weight: bolder;
+    color: green;
+    text-decoration: dotted;
+    background-color: burlywood;
+}
+h2 {
+    font-weight: 600;
+    color: blueviolet;
+    text-decoration: dashed;
+}
+h3 {
+    font-weight: 400;
+    color: chartreuse;
+    text-decoration: wavy;
+}
